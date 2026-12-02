@@ -1,0 +1,99 @@
+#EXTM3U
+#EXTINF:-1,Новий канал HD UA
+https://live.uspeh.my/8130/video.m3u8?token=p38CeA56C8wzWCm3
+#EXTINF:-1,ICTV 2 HD UA
+https://live.uspeh.my/8077/video.m3u8?token=p38CeA56C8wzWCm3
+#EXTINF:-1,1+1 Україна HD UA
+https://live.uspeh.my/8482/video.m3u8?token=p38CeA56C8wzWCm3
+#EXTINF:-1,СТБ HD UA
+https://live.uspeh.my/8090/video.m3u8?token=p38CeA56C8wzWCm3
+#EXTINF:-1,Інтер HD UA
+https://live.uspeh.my/8089/video.m3u8?token=p38CeA56C8wzWCm3
+#EXTINF:-1,2+2 HD UA
+https://live.uspeh.my/8117/video.m3u8?token=p38CeA56C8wzWCm3
+#EXTINF:-1,Мега HD UA
+https://live.uspeh.my/8100/video.m3u8?token=p38CeA56C8wzWCm3
+#EXTINF:-1,1+1 Україна (резерв)
+http://portal.ott.pink/C5UK_1plus1SD/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
+#EXTINF:-1,1+1 Марафон
+https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8
+#EXTINF:-1,Кино ТВ
+http://185.46.16.239:8000/Kino_TV
+#EXTINF:-1,Kino TV (резерв)
+http://194.152.35.17/kino-tv/index.m3u8
+#EXTINF:-1,Киномикс HD
+http://93.170.254.17/Kinomiks/index.m3u8
+#EXTINF:-1,viju+ Premiere HD
+http://185.46.16.239:8000/VIP_Premiere
+#EXTINF:-1,viju+ Megahit HD
+http://185.46.16.239:8000/VIP_Megahit
+#EXTINF:-1,viju+ Comedy HD
+http://185.46.16.239:8000/VIP_Comedy
+#EXTINF:-1,viju TV1000 action
+http://178.134.1.158:8081/tv1000action/index.m3u8?token=tva.in.ua
+#EXTINF:-1,STAR CINEMA HD
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
+#EXTINF:-1,Дом Кино
+http://176.118.197.101/Dom_kino/index.m3u8
+#EXTINF:-1,Кинопоказ
+https://live.uspeh.my/8139/video.m3u8?token=p38CeA56C8wzWCm3
+#EXTINF:-1,Кинокомедия
+https://live.uspeh.my/8042/video.m3u8?token=p38CeA56C8wzWCm3
+#EXTINF:-1,Киносерия
+https://live.uspeh.my/8043/video.m3u8?token=p38CeA56C8wzWCm3
+#EXTINF:-1,Киномикс (резерв)
+http://176.118.197.101/Kinomix/index.m3u8
+#EXTINF:-1,ЕВРОКИНО
+http://176.118.197.101/Evrokino/index.m3u8
+#EXTINF:-1,Cinema
+http://194.152.35.17/cinema/index.m3u8
+#EXTINF:-1,CINEMA (резерв)
+http://176.118.197.101/Cinema/index.m3u8
+#EXTINF:-1,Родное кино
+https://live.uspeh.my/8096/video.m3u8?token=p38CeA56C8wzWCm3
+#EXTINF:-1,Любимое кино
+http://176.118.197.101/LubimoeKino/index.m3u8
+#EXTINF:-1,Мир сериала
+http://176.118.197.101/MirSeriala/index.m3u8
+#EXTINF:-1,ТВ 21
+http://178.134.1.158:8081/TVXXI/index.m3u8?token=test
+#EXTINF:-1,КИНОСАТ
+http://5.188.221.43:8080/play/kinosat
+#EXTINF:-1,Кино 1 International
+http://kino-1.catcast.tv/content/38617/index.m3u8
+#EXTINF:-1,NST
+http://178.134.1.158:8081/nst/index.m3u8?token=tva.in.ua
+#EXTINF:-1,Discovery
+http://195.64.140.147:10151/151
+#EXTINF:-1,National Geographic HD
+http://195.64.140.147:10153/153
+#EXTINF:-1,Animal Planet HD
+http://195.64.140.147:10032/32
+#EXTINF:-1,Viasat Nature
+http://195.64.140.147:10146/146
+#EXTINF:-1,Viasat History
+http://195.64.140.147:10145/145
+#EXTINF:-1,Моя планета HD
+http://185.46.16.239:8000/Planeta_HD
+#EXTINF:-1,Живая планета
+http://185.46.16.239:8000/Zhivaya_Planeta
+#EXTINF:-1,Наука 2.0
+http://185.46.16.239:8000/Nauka_2.0
+#EXTINF:-1,Доктор
+http://185.46.16.239:8000/Doktor
+#EXTINF:-1,Здоровое ТВ
+http://176.118.197.125/Zdorovoe-TV/index.m3u8
+#EXTINF:-1,1+1 International
+https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
+#EXTINF:-1,НТН
+https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
+#EXTINF:-1,СТС
+http://5.188.221.43:8080/play/sts
+#EXTINF:-1,ТВ3
+http://194.152.35.17/tv-3/index.m3u8
+#EXTINF:-1,ТНТ
+http://185.46.16.239:8000/TNT
+#EXTINF:-1,МузТВ
+http://185.46.16.239:8000/Muz_TV
+#EXTINF:-1,Матч ТВ
+http://5.188.221.43:8080/play/match
